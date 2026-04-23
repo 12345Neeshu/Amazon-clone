@@ -1,0 +1,81 @@
+.homeDetails {
+    width: 100%;
+    padding: 20px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: rgb(238, 235, 235);
+}
+
+.homeDetailsLongCard {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    background-color: white;
+}
+
+.homeDetailsLongCardTitle {
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.homeDetailsLongCardItem {
+    display: flex;
+    flex-shrink: 0;
+    margin-top: 10px;
+    cursor: pointer;
+    flex-direction: column;
+    width: 17%;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 10px;
+    background-color: rgb(247, 247, 247);
+}
+
+.scrollDiv {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    overflow-x: auto;
+}
+
+.scrollDiv::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.homeDetailsLongCardItemImg {
+    width: 60%;
+}
+
+.homeDetailsLongCardItemImgDetail {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.homeDetailsLongCardItemImgTopDetail {
+    display: flex;
+    gap: 5px ;
+}
+
+.homeDetailPercentageoff {
+    padding: 4px 6px;
+    background-color: #cc0c39;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 2px;
+    color: white;
+}
+
+.limitedTimeDealhomeDetail {
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.bottomHomeDetail {
+    font-size: 12px;
+    padding: 2px 0;
+}

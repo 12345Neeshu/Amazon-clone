@@ -1,0 +1,44 @@
+{
+    "product":[
+        {
+            "id": "1",
+            "name": "HP OmniBook 5 OLED (Previously Pavilion), Snapdragon X Processor (16GB LPDDR5x, 512GB SSD) 2K, 14''/35.6cm,..",
+            "price": 78990,
+            "quantity": 1,
+            "imageUrl": "https://m.media-amazon.com/images/I/71fHNU8KnQL._AC_UY327_FMwebp_QL65_.jpg"
+        },
+
+        {
+            "id": "2",
+            "name": "Noise Buds N1 Pro Truly Wireless Earbuds with Metallic Finish, ANC(Upto 30Db), 60H of Playtime, Dual Pairing,..",
+            "price": 1399,
+            "quantity": 1,
+            "imageUrl": "https://m.media-amazon.com/images/I/612FzKUOH1L._AC_UL480_FMwebp_QL65_.jpg"
+        },
+
+                {
+            "id": "3",
+            "name": "truke New Launch BTG Ultra True Wireless in Ear Earbuds, 40ms Ultra Low Latency Battle Mode™ Gaming Ear Buds, 60H...",
+            "price": 1099,
+            "quantity": 1,
+            "imageUrl": "https://m.media-amazon.com/images/I/71ded9+DxaL._AC_UL480_FMwebp_QL65_.jpg"
+        },
+
+                {
+            "id": "4",
+            "name": "Lifelong Electronics Travel Adapter Gan Fast Charger | 50W (25W Tangle-Free Retractable Type-C Cable +...",
+            "price": 1399,
+            "quantity": 1,
+            "imageUrl": "https://m.media-amazon.com/images/I/61tfR6jcb1L._AC_UL480_FMwebp_QL65_.jpg"
+        },
+
+                {
+            "id": "5",
+            "name": "Boat EnergyShroom PB331 (Magsafe) 10000mAh Magnetic Wireless Powerbank, 15W Wireless & 22.5W Wired...",
+            "price": 1599,
+            "quantity": 1,
+            "imageUrl": "https://m.media-amazon.com/images/I/71a43QAR+sL._AC_UL480_FMwebp_QL65_.jpg"
+        }
+
+    ]
+}
